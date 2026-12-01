@@ -1,0 +1,56 @@
+/* Hallmark · part of the Almanac system stamped in style.css: the game-replica panels (weapon card, pet card, hunter skill line, build ring).
+ * These copy the game's own screens, so they keep its dark panel and its rarity colours as data colours, all declared here as tokens. */
+:root {
+  --game-panel: oklch(20% 0.018 300); --game-panel-2: oklch(25% 0.020 300); --game-tile: oklch(17% 0.016 300);
+  --game-line: oklch(46% 0.060 300); --game-line-soft: oklch(33% 0.035 300);
+  --game-ink: oklch(93% 0.012 300); --game-mute: oklch(76% 0.020 300);
+  --game-gold: oklch(82% 0.130 85); --game-pur: oklch(76% 0.150 315); --game-good: oklch(80% 0.140 150); --game-bad: oklch(74% 0.150 40);
+  --game-blue: oklch(77% 0.110 250); --game-teal: oklch(71% 0.100 185); --game-abyss: oklch(60% 0.180 305); --game-old: oklch(70% 0.010 300);
+  --game-hp: oklch(65% 0.170 38); --game-sat: oklch(75% 0.140 70); --game-mood: oklch(72% 0.140 145); --game-stam: oklch(64% 0.120 250);
+  --game-btn: oklch(45% 0.120 35); --game-btn-ink: oklch(97% 0.008 60); --game-red: oklch(45% 0.140 25);
+  --game-shadow: oklch(0% 0 0 / 0.35); --game-scrim: oklch(0% 0 0 / 0.6); --game-wash: oklch(100% 0 0 / 0.05); --game-dark-wash: oklch(0% 0 0 / 0.45);
+  --tier-s: oklch(74% 0.110 85); --tier-a: oklch(58% 0.150 300); --tier-b: oklch(62% 0.110 250);
+  --pet-s-1: oklch(31% 0.035 85); --pet-s-2: oklch(23% 0.025 85);
+  --pet-a-1: oklch(27% 0.050 300); --pet-a-2: oklch(20% 0.040 300);
+  --pet-b-1: oklch(27% 0.005 300); --pet-b-2: oklch(21% 0.005 300);
+  --line-fixed: oklch(80% 0.140 65); --line-rand: oklch(72% 0.120 250); --line-god: oklch(78% 0.120 310); --line-job: oklch(80% 0.160 145);
+}
+
+/* Weapon cards (Hiệu ứng vũ khí, Unique). */
+.gcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: var(--space-sm); margin: var(--space-sm) 0; }
+.gcard { border-top: var(--rule-bar) solid var(--color-ink); padding: var(--space-sm); background: var(--color-paper-2); }
+.gcard .g-title { font: 600 var(--text-md)/1.2 var(--font-display); color: var(--color-ink); padding: var(--space-2xs) 0; }
+.gcard .g-head { display: flex; gap: var(--space-sm); margin: var(--space-xs) 0; align-items: center; }
+.gcard .g-ico { width: 68px; height: 68px; border: var(--rule-bar) solid var(--game-gold); background: var(--game-red); color: var(--game-ink); display: flex; align-items: center; justify-content: center; flex: none; }
+.gcard .g-ico img { image-rendering: pixelated; max-height: 56px; max-width: 56px; }
+.gcard .job { color: var(--color-success); font-weight: 600; }
+.g-lines { background: var(--game-panel); color: var(--game-ink); padding: var(--space-xs) var(--space-sm); margin: 0; }
+.g-lines .muted, .g-lines .g-desc .muted { color: var(--game-mute); }
+.g-lines li { list-style: none; margin: var(--space-2xs) 0; padding-left: var(--space-md); position: relative; }
+.g-lines li::before { content: "◇"; position: absolute; left: 0; opacity: .7; }
+.g-lines .fixed { color: var(--line-fixed); }
+.g-lines .rand { color: var(--line-rand); }
+.g-lines .god { color: var(--line-god); }
+.g-lines i { opacity: .75; font-style: normal; }
+.g-lines .muted { font-size: var(--text-xs); }
+.g-desc { margin-top: var(--space-2xs); padding: var(--space-2xs) var(--space-xs); border: var(--rule-hair) solid var(--game-line-soft); background: var(--game-wash); color: inherit; font-size: var(--text-xs); line-height: 1.4; font-weight: 400; }
+.g-sk { float: left; margin: 0 var(--space-xs) var(--space-3xs) 0; border: var(--rule-hair) solid var(--game-gold); image-rendering: pixelated; }
+.g-lore { margin-top: var(--space-2xs); font-style: italic; color: var(--color-muted); font-size: var(--text-xs); }
+
+/* Pet card (Thú cưỡi). --pc, --bg1, --bg2 come inline from the tier, as tokens. */
+.pcard { width: 230px; border: var(--rule-bar) solid var(--pc); background: var(--bg1); color: var(--game-ink); padding: var(--space-xs) var(--space-xs) var(--space-sm); text-align: center; }
+.pcard .stars { color: var(--game-blue); font-size: var(--text-md); }
+.pcard .stars i { color: var(--game-old); font-style: normal; }
+.pcard .nm { font-weight: 600; margin: var(--space-3xs) 0; }
+.pcard .nm b { color: var(--pc); margin-left: var(--space-2xs); }
+.pcard .spr { height: 96px; display: flex; align-items: center; justify-content: center; background: var(--bg2); }
+.pcard .spr img { image-rendering: pixelated; max-height: 88px; max-width: 150px; }
+.pcard .strip { background: var(--game-dark-wash); color: var(--game-good); font-size: var(--text-sm); padding: var(--space-3xs) 0; }
+.pcard .bars { display: flex; gap: var(--space-2xs); justify-content: center; margin: var(--space-2xs) 0; }
+.pcard .bars span { width: 34px; height: 5px; }
+.pcard .bars span.off { background: var(--game-old); }
+.pcard .badges { display: flex; gap: var(--space-xs); justify-content: center; }
+.pcard .badges div { border: var(--rule-bar) solid var(--game-gold); padding: var(--space-2xs) var(--space-xs); font-size: var(--text-xs); background: var(--game-dark-wash); min-width: 78px; }
+
+/* Hunter skill: the game's orange skill line. */
+.skline { margin: var(--space-xs) 0; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); font-size: var(--text-md); color: var(--color-ink); }

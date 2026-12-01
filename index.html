@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EHT Wiki</title>
+<meta name="description" content="Wiki tra cứu Evil Hunter Tycoon: quái, vật phẩm, trang bị, kỹ năng, số cân bằng đọc từ file game, và trang build trang bị.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="shell.css">
+<link rel="stylesheet" href="game.css">
+<link rel="stylesheet" href="gear-builder/style.css">
+</head>
+<body>
+<header>
+  <a id="logo" href="#home">EHT Wiki</a>
+  <div id="gwrap"><input id="gq" type="search" placeholder="Tìm trong toàn bộ wiki (phím /)…" autocomplete="off"><div id="gres" hidden></div></div>
+  <a id="builder-link" class="muted" href="#builder">Build trang bị</a>
+  <span id="ver" class="muted"></span>
+</header>
+<div id="layout">
+<aside id="side"><nav id="cats" hidden></nav><nav id="tabs"></nav></aside>
+<div id="content">
+<div id="crumbs"></div>
+<section id="home" hidden></section>
+<div class="bar">
+  <input id="q" type="search" placeholder="Lọc danh sách này theo tên (Việt, Anh, Hàn)…" autocomplete="off">
+  <select id="sub" hidden></select>
+  <span id="flt"></span>
+  <span id="count" class="muted"></span>
+</div>
+<main>
+  <ul id="list"></ul>
+  <section id="detail"><p class="muted">Chọn một mục để xem chi tiết.</p></section>
+</main>
+</div>
+</div>
+<footer class="muted">
+  Số liệu đọc từ file game trong APK, không phải từ server. Cột nào ghi “chưa rõ nghĩa” thì chưa xác minh được tên thật.
+  Riêng tab “Build trang bị” ghi nguồn từng phần ngay trong trang (APK, trang cộng đồng, bảng ảnh cộng đồng).
+</footer>
+<script src="data.js"></script>
+<script src="costumes.js"></script>
+<script src="monstercats.js"></script>
+<script src="icons.js"></script>
+<script src="guides.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+<script src="systems.js"></script>
+<script src="rules.js"></script>
+<script src="sources.js"></script>
+<script src="measured.js"></script>
+<script src="weaponskills-data.js"></script>
+<script src="wskill-img.js"></script>
+<script src="weapons.js"></script>
+<script src="hunterskills-data.js"></script>
+<script src="subjobskills-data.js"></script>
+<script src="jobtraits-data.js"></script>
+<script src="growup-data.js"></script>
+<script src="hunterskills.js"></script>
+<script src="skilltrees.js"></script>
+<script src="mounts.js"></script>
+<script src="mount-img.js"></script>
+<script src="mountstab.js"></script>
+<script src="costumes-data.js"></script>
+<script src="costfix.js"></script>
+<script src="costume-img.js"></script>
+<script src="skins-data.js"></script>
+<script src="costumetab.js"></script>
+<script src="unique.js"></script>
+<script src="legacy-data.js"></script>
+<script src="legacy.js"></script>
+<script src="balance.js"></script>
+<script src="balance-community.js"></script>
+<script src="mountguide.js"></script>
+<script src="ranchraid.js"></script>
+<script src="gear-builder/items.js"></script>
+<script src="gear-builder/catalog.js"></script>
+<script src="gear-builder/counter.js"></script>
+<script src="gear-builder/calc.js"></script>
+<script src="gear-builder/stats.js"></script>
+<script src="gear-builder/app.js"></script>
+<script src="gear-builder/tab.js"></script>
+<script src="nav.js"></script>
+<script src="shell.js"></script>
+<script src="article.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
